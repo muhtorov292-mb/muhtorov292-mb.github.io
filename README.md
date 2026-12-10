@@ -60,7 +60,22 @@ saqlang (kvadrat shakldagi rasm eng yaxshi ko'rinadi).
 `rezyume.html` sahifasini oching va **"PDF sifatida saqlash"** tugmasini
 bosing. Brauzerning chop etish oynasida **"Save as PDF"** ni tanlang.
 
-## GitHub'ga joylash
+## GitHub Pages
 
-Sayt tayyor bo'lgach, loyihani o'zingiz aytgan GitHub akkauntiga yuklaymiz.
-Hozircha hech qanday `git push` bajarilmagan.
+Sayt GitHub Pages orqali joylashtirilgan:
+
+- Repozitoriy: **github.com/isroilovmr18-spec/isroilovmr18-spec.github.io**
+- Jonli manzil: **https://isroilovmr18-spec.github.io/**
+
+Pages `main` branch ildizidan (`/`) avtomatik yangilanadi. O'zgartirish
+kiritgandan so'ng quyidagini bajarish kifoya:
+
+```bash
+git add .
+git commit -m "Yangilanish"
+git push
+```
+
+Bir necha daqiqadan keyin sayt yangi holatda ko'rinadi. `.nojekyll` fayli
+Jekyll ishlov berishini o'chirib qo'yadi, shuning uchun CSS/JS fayllar
+to'g'ridan-to'g'ri yuklanadi.
